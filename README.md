@@ -2,6 +2,8 @@
 
 GraspMemoEdu Academy Bridge 在 IntelliJ IDEA 中打开网站上的练习，并将 IDEA 的作答检查结果回传给当前学习账号。
 
+个人自由学习的 Java 练习需要 v0.1.5 或更新版本。从「到期个人练习」打开独立窗口，使用本机隔离检查器运行测试。安装同一 Release 的 `GraspMemoEduStudyJavaChecker-0.1.5.zip` 后，将现有 `code_checker.helper` 指向其中的 `scripts/code_check.py`。检查器沿用配置中的 Python、WSL 发行版和 Linux JDK。源码和未确认的回执保存在本机。运行环境没有就绪时，原作答仍可重试。
+
 从 GraspMemoEdu 的计算机科学指南打开 [IntelliJ IDEA 安装小节](https://memoedu.github.io/GraspMemoEdu-Pages/#/subjects/cs/guide?section=idea-setup)，复制提示词交给本机 Agent。预编译插件与 SHA-256 在 [Releases](https://github.com/memoedu/GraspMemoEdu-IDEA/releases)。
 
 ## 兼容与安装入口
