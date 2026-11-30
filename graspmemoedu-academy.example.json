@@ -1,5 +1,12 @@
 {
   "api_origin": "https://124.221.144.155",
   "manifest": "<absolute path to the matching authorized Academy manifest.json>",
-  "data_dir": "<absolute path to a private writable GraspMemoEdu Academy directory>"
+  "data_dir": "<absolute path to a private writable GraspMemoEdu Academy directory>",
+  "code_checker": {
+    "python": "<absolute path to Windows Python>",
+    "helper": "<absolute path to the matching scripts/code_check.py>",
+    "packages": "<absolute path to authorized course test packages>",
+    "distribution": "<configured WSL distribution>",
+    "jdk": "<absolute Linux JDK path inside the distribution>"
+  }
 }
